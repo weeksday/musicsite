@@ -1,7 +1,7 @@
 <?php
 require("includes/bd.php");
 require("includes/connection.php");
-$UID = (int)$UID;?>
+?>
 <!DOCTYPE html>
 <html lang="en">
     <head>
