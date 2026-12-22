@@ -1,2 +1,28 @@
-# musicsite
-Project is in development now. See the site http://musicsite.com.swtest.ru/index.php 
+# Musicsite — платформа музыкальных статей
+
+Веб-приложение на PHP и MySQL (`mysqli`) для публикации, редактирования и фильтрации музыкальных статей с системой аккаунтов и отзывов.
+
+## Функционал
+- Регистрация, вход и выход пользователей с серверными сессиями
+- Создание, редактирование и удаление собственных статей (`create.php`, `editart.php`)
+- Фильтрация статей по тематикам (`articles.php`)
+- Личный кабинет со списком своих публикаций и удалением аккаунта (`profile.php`, `delete.php`)
+- Добавление и просмотр отзывов (`writeotziv.php`, `userotziv.php`, `otzivi.php`)
+
+## Стек
+- **Backend:** PHP (`mysqli`, серверные сессии)
+- **Database:** MySQL / MariaDB (`utf8mb4`)
+- **Frontend:** HTML, CSS
+- **Web Server:** Apache (`.htaccess`)
+
+## Реализованные меры безопасности
+- **Пароли и сессии:** хэширование через `password_hash()` (bcrypt, `PASSWORD_DEFAULT`), проверка через `password_verify()`, вызов `session_regenerate_id(true)` при входе, настройки сессионной куки `HttpOnly` и `SameSite=Lax`, принудительный `exit` после редиректов.
+- **Защита от SQL-инъекций:** приведение числовых параметров к `(int)` и экранирование строкового ввода через `mysqli_real_escape_string()` с кодировкой `utf8mb4`.
+- **Защита от XSS:** экранирование пользовательского вывода через `htmlspecialchars(..., ENT_QUOTES, 'UTF-8')`.
+- **Защита от IDOR:** проверка владельца записи (`AND autor = $UID`) при просмотре, обновлении и удалении статей в `editart.php`.
+- **Конфигурация и файлы:** реальный файл подключения `includes/bd.php` исключён из репозитория (добавлен шаблон `includes/bd.example.php`), директории медиафайлов закрыты от выполнения скриптов и листинга через `.htaccess`.
+
+## Локальный запуск
+1. Скопируйте `includes/bd.example.php` в `includes/bd.php` и укажите свои параметры подключения к MySQL.
+2. Убедитесь, что для колонки `password` в таблице `users` задан тип `VARCHAR(255)`.
+3. Разместите проект в корневой директории Apache с поддержкой PHP и `mysqli`.
