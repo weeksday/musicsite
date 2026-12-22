@@ -1,0 +1,180 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: url(/img/Скриншот\ 24-02-2025\ 194121.jpg);
+    background-position-x: center;
+    background-position-y: top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #181818;
+    color: #bd9116;
+    max-width: 100%;
+    margin: 0;
+}
+h1, h2, h3, h4{
+    text-align: center;
+    margin: auto;
+}
+h1{
+    font-size: 40px;
+    padding-top: 20px;
+}
+h2{
+    font-size: 30px;
+}
+h3{
+    padding-top: 10px;
+}
+a{
+    color: #aa8214;
+}
+li{
+    max-width: 100%;
+}
+img{
+    margin-top: 2px;
+    margin-bottom: 2px;
+    max-width: 100%;
+}
+footer {
+    flex-direction: column;
+    display: flex;
+    width: 100%;
+    bottom: 0;
+    right: 0;
+    left: 0;
+}
+.menu-main {
+    list-style: none;
+    text-align: center;
+}
+.menu-main li{
+    display: inline-block;
+    margin: 0 39px 10px 0px;
+}
+.menu-main a{
+    text-decoration: none;
+    font-size: 18px;
+}
+.choose{
+    text-align: center;
+}
+div.choise{
+    background-color: #e0c164;
+    color: #795c0e;
+    width: 250px;
+    height: 250px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    display: inline-block;
+    vertical-align: bottom;
+    text-align: center;
+    text-decoration: none;
+}
+.choise h6, h5, h4{
+    margin: 10px 0 10px 0;
+}
+.instr{
+    text-align: center;
+    border-radius: 5px;
+    padding-bottom: 3px;
+}
+.theory{
+    text-align: center;
+}
+.formes{
+    background-color: #e0c164;
+    color: #795c0e;
+    text-align: center;
+    margin: auto;
+    border-radius: 10px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    width: 500px;
+    max-width: 100%;
+}
+.formes input{
+    background-color: #e0c164;
+    border-color: #795c0e;
+    border-style:solid;
+    border-width: 1px;
+    font-weight: bolder;
+    color: #795c0e;
+    height: 20px;
+    width: 300px;
+    padding: 0;
+}
+.formes select{
+    background-color: #e0c164;
+    border-color: #795c0e;
+    font-weight: bolder;
+    color: #795c0e;
+    width: 300px;
+    height: 20px;
+    padding: 0;
+}
+.formes textarea{
+    background-color: #e0c164;
+    border-color: #795c0e;
+    font-weight: bolder;
+    color: #795c0e;
+    resize: vertical;
+    width: 300px;
+    height: 20px;
+    padding: 0;
+}
+.formes p{
+    margin: 10px 0 10px 0;
+}
+.formes h2{
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+.filter{
+    background-color: #e0c164;
+    color: #795c0e;
+    text-align: center;
+    margin: auto;
+    border-radius: 10px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    width: 250px;
+}
+.filter input{
+    background-color: #e0c164;
+    border-color: #795c0e;
+    border-style:solid;
+    border-width: 1px;
+    font-weight: bolder;
+    color: #795c0e;
+    height: 20px;
+    width: 65px;
+    padding: 0;
+}
+.filter select{
+    background-color: #e0c164;
+    border-color: #795c0e;
+    font-weight: bolder;
+    color: #795c0e;
+    height: 20px;
+    width: 175px;
+    padding: 0;
+}
+.submit input{
+    width: 304px;
+}
+.knopki{
+    text-decoration: none;
+    text-align: center;
+    padding: auto;
+    margin: auto;
+}
+.knopki button{
+    background-color: #e0c164;
+    border-style: hidden;
+    border-radius: 3px;
+    color: #795c0e;
+}
+.autor{
+    font-size: larger;
+}
