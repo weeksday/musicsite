@@ -13,7 +13,7 @@
 - **Backend:** PHP (`mysqli`, серверные сессии)
 - **Database:** MySQL / MariaDB (`utf8mb4`)
 - **Frontend:** HTML, CSS
-- **Web Server:** Apache (`.htaccess`)
+- **Web Server:** Apache
 
 ## Реализованные меры безопасности
 - **Пароли и сессии:** хэширование через `password_hash()` (bcrypt, `PASSWORD_DEFAULT`), проверка через `password_verify()`, вызов `session_regenerate_id(true)` при входе, настройки сессионной куки `HttpOnly` и `SameSite=Lax`, принудительный `exit` после редиректов.
