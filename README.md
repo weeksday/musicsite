@@ -10,8 +10,8 @@
 - Добавление и просмотр отзывов (`writeotziv.php`, `userotziv.php`, `otzivi.php`)
 
 ## Стек
-- **Backend:** PHP (`mysqli`, серверные сессии)
-- **Database:** MySQL / MariaDB (`utf8mb4`)
+- **Backend:** PHP
+- **Database:** MySQL
 - **Frontend:** HTML, CSS
 - **Web Server:** Apache
 
